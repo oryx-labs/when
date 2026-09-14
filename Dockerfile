@@ -7,6 +7,7 @@ COPY when-observability when-observability
 COPY when-sink-spi when-sink-spi
 COPY when-sink-http when-sink-http
 COPY when-sink-kafka when-sink-kafka
+COPY when-sink-file when-sink-file
 COPY when-delivery when-delivery
 COPY when-api when-api
 COPY when-admin-api when-admin-api
